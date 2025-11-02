@@ -1,0 +1,22 @@
+# Python
+*.pyc
+__pycache__/
+*.pyo
+
+# Virtualenv
+.venv/
+env/
+venv/
+ENV/
+*.egg-info/
+
+# IDE
+.idea/
+.vscode/
+
+# Secrets
+.env
+
+# System files
+.DS_Store
+Thumbs.db
